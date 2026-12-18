@@ -6,7 +6,7 @@ Spring Boot 3.5.7 · Java 21 · MongoDB · Spring Security · JJWT 0.12.6 · spr
 
 | Resource | URL |
 |---|---|
-| **Live Frontend** | [PASTE_FRONTEND_URL_HERE](PASTE_FRONTEND_URL_HERE) |
+| **Live Frontend** | [https://approvalworkflow-one.vercel.app](https://approvalworkflow-one.vercel.app) |
 | **Live Backend** | [https://approval-workflow-zgga.onrender.com](https://approval-workflow-zgga.onrender.com) |
 
 
