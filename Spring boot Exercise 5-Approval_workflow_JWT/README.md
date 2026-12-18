@@ -2,6 +2,18 @@
 
 Spring Boot 3.5.7 · Java 21 · MongoDB · Spring Security · JJWT 0.12.6 · springdoc OpenAPI.
 
+## Live Links
+
+| Resource | URL |
+|---|---|
+| **Live Frontend** | [PASTE_FRONTEND_URL_HERE](PASTE_FRONTEND_URL_HERE) |
+| **Live Backend** | [https://approval-workflow-zgga.onrender.com](https://approval-workflow-zgga.onrender.com) |
+
+
+> The backend runs on Render's free tier, so the first request after a period of inactivity can take up to a minute.
+
+---
+
 **Authentication:** `POST /api/auth/login` puts the JWT in an **HttpOnly cookie** named `accessToken`.
 JavaScript cannot read it and the browser sends it automatically. Because cookies are sent automatically,
 **CSRF protection is on**: the server issues a readable `XSRF-TOKEN` cookie, and every
